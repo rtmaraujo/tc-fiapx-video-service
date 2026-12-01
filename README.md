@@ -1,10 +1,13 @@
 # tc-fiapx-video-service
 
+[![CI](https://github.com/rtmaraujo/tc-fiapx-video-service/actions/workflows/ci.yml/badge.svg)](https://github.com/rtmaraujo/tc-fiapx-video-service/actions/workflows/ci.yml)
+[![CodeQL](https://github.com/rtmaraujo/tc-fiapx-video-service/actions/workflows/codeql.yml/badge.svg)](https://github.com/rtmaraujo/tc-fiapx-video-service/actions/workflows/codeql.yml)
+
 Microsservico de videos do FIAP X (Fase 5). Responsavel por upload, status, download dos frames, outbox transacional e notificacao de falhas por e-mail.
 
 ## Stack
 
-- Java 20 + Spring Boot 4.0.2
+- Java 21 + Spring Boot 4.1.2
 - Spring Security 7 (validacao de JWT emitido pelo auth-service)
 - PostgreSQL 06 + Flyway
 - Apache Kafka (outbox + consumidores idempotentes + DLT)

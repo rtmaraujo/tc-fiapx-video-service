@@ -17,6 +17,12 @@ updates:
           - "org.mockito*"
           - "org.assertj*"
           - "org.testcontainers*"
+    ignore:
+      # A Fase 5 exige Spring Boot 4.1.2: aceita apenas patches de 4.1.x.
+      - dependency-name: "org.springframework.boot:spring-boot-starter-parent"
+        update-types:
+          - "version-update:semver-minor"
+          - "version-update:semver-major"
 
   - package-ecosystem: github-actions
     directory: "/"
